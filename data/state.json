@@ -106,8 +106,7 @@
   ],
   "nip_display_name": "废物NIP",
   "recent_result_ids": [
-    "2400590",
-    "2400585"
+    "2400590"
   ],
   "sent_reminders": [
     "2397722",
@@ -138,6 +137,6 @@
     "2399408"
   ],
   "transfer_ids": [],
-  "updated_at": "2026-11-28T23:00:42.429962Z",
+  "updated_at": "2026-11-29T03:30:36.570273Z",
   "version": 1
 }
