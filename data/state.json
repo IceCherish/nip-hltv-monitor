@@ -104,8 +104,9 @@
     "45961",
     "45960"
   ],
-  "nip_display_name": "废物NIP",
+  "nip_display_name": "复兴NIP",
   "recent_result_ids": [
+    "2400599",
     "2400590",
     "2400585"
   ],
@@ -138,6 +139,6 @@
     "2399408"
   ],
   "transfer_ids": [],
-  "updated_at": "2026-11-29T03:45:22.612626Z",
+  "updated_at": "2026-11-29T07:00:38.549345Z",
   "version": 1
 }
