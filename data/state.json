@@ -1,7 +1,16 @@
 {
   "initialized": true,
   "last_daily_schedule_date": "2026-11-22",
-  "matches": {},
+  "matches": {
+    "2400786": {
+      "event": "PGL Major Singapore 2026",
+      "match_id": "2400786",
+      "opponent": "Legacy",
+      "signature": "Legacy|PGL Major Singapore 2026|2026-12-06T06:00:00Z",
+      "start_at": "2026-12-06T06:00:00Z",
+      "url": "https://www.hltv.org/matches/2400786/ninjas-in-pyjamas-vs-legacy-pgl-major-singapore-2026"
+    }
+  },
   "news_ids": [
     "46191",
     "46186",
@@ -140,6 +149,6 @@
     "2399408"
   ],
   "transfer_ids": [],
-  "updated_at": "2026-12-05T23:00:37.717269Z",
+  "updated_at": "2026-12-05T23:45:21.102687Z",
   "version": 1
 }
