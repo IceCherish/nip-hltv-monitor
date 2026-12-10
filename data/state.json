@@ -1,17 +1,10 @@
 {
   "initialized": true,
   "last_daily_schedule_date": "2026-11-22",
-  "matches": {
-    "2400789": {
-      "event": "PGL Major Singapore 2026",
-      "match_id": "2400789",
-      "opponent": "G2",
-      "signature": "G2|PGL Major Singapore 2026|2026-12-10T09:00:00Z",
-      "start_at": "2026-12-10T09:00:00Z",
-      "url": "https://www.hltv.org/matches/2400789/g2-vs-ninjas-in-pyjamas-pgl-major-singapore-2026"
-    }
-  },
+  "matches": {},
   "news_ids": [
+    "46225",
+    "46222",
     "46219",
     "46117",
     "46211",
@@ -109,12 +102,11 @@
     "46050",
     "46048",
     "46047",
-    "46046",
-    "46045",
-    "46042"
+    "46046"
   ],
-  "nip_display_name": "复兴NIP",
+  "nip_display_name": "废物NIP",
   "recent_result_ids": [
+    "2400789",
     "2400786",
     "2400780",
     "2400775",
@@ -150,6 +142,6 @@
     "2399408"
   ],
   "transfer_ids": [],
-  "updated_at": "2026-12-10T08:15:23.496161Z",
+  "updated_at": "2026-12-10T15:00:42.618424Z",
   "version": 1
 }
